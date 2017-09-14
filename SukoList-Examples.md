@@ -1,4 +1,4 @@
-# 書き方の例
+# XMLの例
 ## 全部使用
 
 ```xml
@@ -6,7 +6,7 @@
     <PlayList maxSuko="10">UUaminwG9MTO4sLYeC3s6udA</PlayList>
     <Channel maxSuko="10">UCI8U2EcQDPwiQmQMBOtjzKA</Channel>
     <Channel maxSuko="10">UCgQgMOBZOJ1ZDtCZ4hwP1uQ</Channel>
-    <Omaturi></Omaturi>
+    <Omaturi />
     <Movies>
         <Movie>XmaIkLIj_tk</Movie>
         <Movie>mgrL-cxaJ8A</Movie>

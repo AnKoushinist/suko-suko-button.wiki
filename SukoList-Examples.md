@@ -32,5 +32,6 @@
     <Channel maxSuko="10">UCI8U2EcQDPwiQmQMBOtjzKA</Channel>
     <!-- ピンカスと愉快な仲間たち -->
     <Channel maxSuko="10">UCvtK7490fPF0TacbsvQ2H3g</Channel>
+</SukoList>
 ```
 

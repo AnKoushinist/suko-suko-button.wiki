@@ -24,7 +24,7 @@ SukoSukoCui.exe [EMIAL] [PASSWORD] <CHANNEL ID | SUKO LIST>
 - --proxy [`STR`] : プロキシSTR経由にする
 - --export-suko [`PATH`] : 最終的な動画のリストを、すこリストとして`PATH`に出力。
 - --export-error [`PATH`] : 最終的にエラーのままですこれなかった動画のリストを、すこリストとして`PATH`に出力。
-- --import-skip [`PATH`] : `PATH`に指定されたすこリストの動画を、最終的な動画リストから削除。Moviesタグのみ有効なので注意。
+- --import-skip [`PATH`] : `PATH`に指定されたすこリストの動画を、最終的な動画リストから削除。`Movies`タグのみ有効なので注意。
 SUKOAuto.exe(原作)のオプションも一部使用できますが、実装に自信がないのでおすすめしません。
 ***
 

@@ -1,4 +1,6 @@
-# 原文
+# すこすこ砲の使い方
+
+## 原文 (エラーメッセージ)
 ```
 エラー: [EMIAL] [PASSWORD] <CHANNEL ID | SUKO LIST>
 オプション: 

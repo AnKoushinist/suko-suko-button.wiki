@@ -6,7 +6,7 @@
 
 - 動画を狙い撃ち
 - 特定のチャンネルの最新10件をすこる(`--suko 10`や`--first-10`と同じこと)
-- [Webすこ砲](http://websuko.xyz/tools/)の`omaturi`
+- -[Webすこ砲](http://websuko.xyz/tools/)の`omaturi`-
 
 もちろん、これらを組み合わせて使うこともできます。    
 「すこリスト」のルート要素は`SukoList`であり、基本形は以下のようになります。

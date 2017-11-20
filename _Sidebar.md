@@ -1,1 +1,1 @@
-ヒカルWikiのGitHub Wiki転載する人募集中
+ヒカルWikiをGitHub Wikiに転載する人募集中
